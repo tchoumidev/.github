@@ -1,0 +1,7 @@
+{
+    "name": "Tchoumi",
+    "description": "Build and test a Node.js project with npm.",
+    "iconName": "nodejs",
+    "categories": ["npm" ],
+    "labels": ["preview"]
+}
